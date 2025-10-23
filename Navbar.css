@@ -1,0 +1,35 @@
+.Nav-enlace{
+    display: inline-block;
+    background: #FF0000;
+    color: aliceblue;
+    padding: 10px 30px;
+    text-decoration: none;
+}
+.Nav-enlace:hover{
+    background: #B22222;
+}
+nav{
+    background: purple;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+.Boton{
+    background: 	#FF0000;
+    color: aliceblue;
+    padding: 10px 0;
+    border: 2px solid #FFF;
+    display: none;
+}
+@media (max-width: 600px){
+    nav{
+        background: black;
+        flex-direction: column;
+    }
+    .Nav-enlace{
+        margin: 10px 0;
+    }
+    .Boton{
+        display: inline-block
+    }
+}
